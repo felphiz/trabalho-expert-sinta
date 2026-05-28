@@ -1,0 +1,110 @@
+================================================================================
+1. VARIAVEIS DE ENTRADA
+================================================================================
+
+computador_liga
+Valores: sim, nao
+
+computador_travado
+Valores: sim, nao
+
+internet_funciona
+Valores: sim, nao, parcial
+
+cabo_ou_wifi_conectado
+Valores: sim, nao, nao_sei
+
+usuario_esta_remoto
+Valores: sim, nao
+
+vpn_conectada
+Valores: sim, nao, nao_se_aplica
+
+outros_sistemas_funcionam
+Valores: sim, nao, parcial
+
+sistema_principal_abre
+Valores: sim, nao, parcial
+
+erro_senha_invalida
+Valores: sim, nao
+
+usuario_esqueceu_senha
+Valores: sim, nao
+
+conta_bloqueada
+Valores: sim, nao, nao_sei
+
+caps_lock_ativo
+Valores: sim, nao, nao_sei
+
+acesso_parou_apos_troca_senha
+Valores: sim, nao
+
+mensagem_sem_permissao
+Valores: sim, nao
+
+outros_usuarios_afetados
+Valores: sim, nao, nao_sei
+
+mensagem_servidor_indisponivel
+Valores: sim, nao
+
+problema_apos_atualizacao
+Valores: sim, nao, nao_sei
+
+erro_ocorre_em_tela_especifica
+Valores: sim, nao
+
+sistema_lento_ou_travando
+Valores: sim, nao
+
+reinicializacao_testada
+Valores: sim, nao
+
+usuario_possui_print_erro
+Valores: sim, nao
+
+================================================================================
+2. VARIAVEIS INTERMEDIARIAS
+================================================================================
+
+indicio_credenciais
+Valores: sim, nao
+
+indicio_digitacao_senha
+Valores: sim, nao
+
+indicio_bloqueio_conta
+Valores: sim, nao
+
+indicio_permissao
+Valores: sim, nao
+
+indicio_conectividade
+Valores: sim, nao
+
+indicio_vpn
+Valores: sim, nao
+
+indicio_infraestrutura_local
+Valores: sim, nao
+
+indicio_sistema
+Valores: sim, nao
+
+indicio_servidor
+Valores: sim, nao
+
+indicio_falha_geral
+Valores: sim, nao
+
+================================================================================
+3. VARIAVEL OBJETIVO
+================================================================================
+
+diagnostico_incidente
+Valores:
+- credenciais_ou_acesso
+- conectividade_ou_infraestrutura_local
+- sistema_servidor_ou_permissao

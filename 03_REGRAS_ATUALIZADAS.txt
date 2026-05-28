@@ -1,0 +1,279 @@
+# 03 - REGRAS ATUALIZADAS DO SISTEMA
+
+As regras foram separadas sem uso de OU para facilitar o cadastro no Expert SINTA.
+
+Use o campo de confianca como 100, caso o programa solicite.
+
+================================================================================
+REGRAS INTERMEDIARIAS
+================================================================================
+
+R01 - Credenciais - senha invalida
+
+SE:
+erro_senha_invalida = sim
+
+ENTAO:
+indicio_credenciais = sim
+
+--------------------------------------------------------------------------------
+
+R02 - Credenciais - usuario esqueceu senha
+
+SE:
+usuario_esqueceu_senha = sim
+
+ENTAO:
+indicio_credenciais = sim
+
+--------------------------------------------------------------------------------
+
+R03 - Credenciais - conta bloqueada
+
+SE:
+conta_bloqueada = sim
+
+ENTAO:
+indicio_bloqueio_conta = sim
+
+--------------------------------------------------------------------------------
+
+R04 - Credenciais - erro de digitacao
+
+SE:
+caps_lock_ativo = sim
+E erro_senha_invalida = sim
+
+ENTAO:
+indicio_digitacao_senha = sim
+
+--------------------------------------------------------------------------------
+
+R05 - Credenciais - troca de senha
+
+SE:
+acesso_parou_apos_troca_senha = sim
+
+ENTAO:
+indicio_credenciais = sim
+
+--------------------------------------------------------------------------------
+
+R06 - Permissao - acesso negado
+
+SE:
+mensagem_sem_permissao = sim
+
+ENTAO:
+indicio_permissao = sim
+
+--------------------------------------------------------------------------------
+
+R07 - Conectividade - cabo ou wifi
+
+SE:
+internet_funciona = nao
+E cabo_ou_wifi_conectado = nao
+
+ENTAO:
+indicio_conectividade = sim
+
+--------------------------------------------------------------------------------
+
+R08 - Conectividade - sistemas fora
+
+SE:
+internet_funciona = nao
+E outros_sistemas_funcionam = nao
+
+ENTAO:
+indicio_conectividade = sim
+
+--------------------------------------------------------------------------------
+
+R09 - VPN - usuario remoto
+
+SE:
+usuario_esta_remoto = sim
+E vpn_conectada = nao
+
+ENTAO:
+indicio_vpn = sim
+
+--------------------------------------------------------------------------------
+
+R10 - Infraestrutura - computador nao liga
+
+SE:
+computador_liga = nao
+
+ENTAO:
+indicio_infraestrutura_local = sim
+
+--------------------------------------------------------------------------------
+
+R11 - Infraestrutura - computador travado
+
+SE:
+computador_travado = sim
+E reinicializacao_testada = nao
+
+ENTAO:
+indicio_infraestrutura_local = sim
+
+--------------------------------------------------------------------------------
+
+R12 - Sistema - sistema nao abre
+
+SE:
+sistema_principal_abre = nao
+E internet_funciona = sim
+E outros_sistemas_funcionam = sim
+
+ENTAO:
+indicio_sistema = sim
+
+--------------------------------------------------------------------------------
+
+R13 - Servidor - indisponivel
+
+SE:
+mensagem_servidor_indisponivel = sim
+
+ENTAO:
+indicio_servidor = sim
+
+--------------------------------------------------------------------------------
+
+R14 - Servidor - falha geral
+
+SE:
+outros_usuarios_afetados = sim
+E mensagem_servidor_indisponivel = sim
+
+ENTAO:
+indicio_falha_geral = sim
+
+--------------------------------------------------------------------------------
+
+R15 - Sistema - problema apos atualizacao
+
+SE:
+problema_apos_atualizacao = sim
+E sistema_lento_ou_travando = sim
+
+ENTAO:
+indicio_sistema = sim
+
+--------------------------------------------------------------------------------
+
+R16 - Sistema - erro em tela especifica
+
+SE:
+erro_ocorre_em_tela_especifica = sim
+E sistema_principal_abre = parcial
+
+ENTAO:
+indicio_sistema = sim
+
+================================================================================
+REGRAS FINAIS DE DIAGNOSTICO
+================================================================================
+
+R17 - Diagnostico - credenciais
+
+SE:
+indicio_credenciais = sim
+
+ENTAO:
+diagnostico_incidente = credenciais_ou_acesso
+
+--------------------------------------------------------------------------------
+
+R18 - Diagnostico - digitacao senha
+
+SE:
+indicio_digitacao_senha = sim
+
+ENTAO:
+diagnostico_incidente = credenciais_ou_acesso
+
+--------------------------------------------------------------------------------
+
+R19 - Diagnostico - bloqueio conta
+
+SE:
+indicio_bloqueio_conta = sim
+
+ENTAO:
+diagnostico_incidente = credenciais_ou_acesso
+
+--------------------------------------------------------------------------------
+
+R20 - Diagnostico - conectividade
+
+SE:
+indicio_conectividade = sim
+
+ENTAO:
+diagnostico_incidente = conectividade_ou_infraestrutura_local
+
+--------------------------------------------------------------------------------
+
+R21 - Diagnostico - VPN
+
+SE:
+indicio_vpn = sim
+
+ENTAO:
+diagnostico_incidente = conectividade_ou_infraestrutura_local
+
+--------------------------------------------------------------------------------
+
+R22 - Diagnostico - infraestrutura local
+
+SE:
+indicio_infraestrutura_local = sim
+
+ENTAO:
+diagnostico_incidente = conectividade_ou_infraestrutura_local
+
+--------------------------------------------------------------------------------
+
+R23 - Diagnostico - sistema
+
+SE:
+indicio_sistema = sim
+
+ENTAO:
+diagnostico_incidente = sistema_servidor_ou_permissao
+
+--------------------------------------------------------------------------------
+
+R24 - Diagnostico - servidor
+
+SE:
+indicio_servidor = sim
+
+ENTAO:
+diagnostico_incidente = sistema_servidor_ou_permissao
+
+--------------------------------------------------------------------------------
+
+R25 - Diagnostico - falha geral
+
+SE:
+indicio_falha_geral = sim
+
+ENTAO:
+diagnostico_incidente = sistema_servidor_ou_permissao
+
+--------------------------------------------------------------------------------
+
+R26 - Diagnostico - permissao
+
+SE:
+indicio_permissao = sim
+
+ENTAO:
+diagnostico_incidente = sistema_servidor_ou_permissao

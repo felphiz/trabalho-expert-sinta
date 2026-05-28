@@ -1,0 +1,66 @@
+================================================================================
+LISTA DE PERGUNTAS
+================================================================================
+
+computador_liga
+Pergunta: O computador liga normalmente?
+
+computador_travado
+Pergunta: O computador esta travado ou sem responder?
+
+internet_funciona
+Pergunta: A internet esta funcionando normalmente?
+
+cabo_ou_wifi_conectado
+Pergunta: O cabo de rede ou Wi-Fi esta conectado?
+
+usuario_esta_remoto
+Pergunta: O usuario esta trabalhando fora da empresa ou em acesso remoto?
+
+vpn_conectada
+Pergunta: A VPN esta conectada?
+
+outros_sistemas_funcionam
+Pergunta: Outros sistemas estao funcionando normalmente?
+
+sistema_principal_abre
+Pergunta: O sistema principal abre normalmente?
+
+erro_senha_invalida
+Pergunta: A mensagem apresentada informa senha invalida?
+
+usuario_esqueceu_senha
+Pergunta: O usuario esqueceu a senha?
+
+conta_bloqueada
+Pergunta: A conta aparece como bloqueada?
+
+caps_lock_ativo
+Pergunta: O Caps Lock esta ativado ou existe possibilidade de erro de digitacao?
+
+acesso_parou_apos_troca_senha
+Pergunta: O acesso parou de funcionar apos uma troca de senha?
+
+mensagem_sem_permissao
+Pergunta: A mensagem apresentada informa falta de permissao ou acesso negado?
+
+outros_usuarios_afetados
+Pergunta: Outros usuarios tambem estao com o mesmo problema?
+
+mensagem_servidor_indisponivel
+Pergunta: A mensagem apresentada informa servidor indisponivel?
+
+problema_apos_atualizacao
+Pergunta: O problema comecou apos uma atualizacao do sistema ou do computador?
+
+erro_ocorre_em_tela_especifica
+Pergunta: O erro ocorre apenas em uma tela, rotina ou operacao especifica?
+
+sistema_lento_ou_travando
+Pergunta: O sistema esta lento ou travando?
+
+reinicializacao_testada
+Pergunta: O usuario ja tentou reiniciar o computador ou o sistema?
+
+usuario_possui_print_erro
+Pergunta: O usuario possui print ou evidencia da mensagem de erro?
