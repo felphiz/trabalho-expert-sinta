@@ -5,7 +5,7 @@ Projeto M2 da disciplina de Inteligencia Artificial I, desenvolvido com o Expert
 ## Integrantes
 
 - Paulo Felipe Torres
-- Mel
+- Mel Izis Godri
 
 ## Tema
 
@@ -50,18 +50,10 @@ O sistema possui:
 sistema-especialista-triagem-ti/
 |
 |-- README.md
-|-- documentacao/
 |   |-- 01_VARIAVEIS.txt
 |   |-- 02_PERGUNTAS.txt
 |   |-- 03_REGRAS_ATUALIZADAS.txt
 |   |-- 04_OBJETIVO_E_CONCLUSOES.txt
-|   |-- 05_MAPA_MENTAL.txt
-|   |-- 06_PASSO_A_PASSO_EXPERT_SINTA.txt
-|
-|-- apresentacao/
-|   |-- ROTEIRO_VIDEO.txt
-|
-|-- projeto-expert-sinta/
 |   |-- triagem_incidentes_ti.bcm
 ```
 
@@ -69,20 +61,8 @@ sistema-especialista-triagem-ti/
 
 O arquivo `triagem_incidentes_ti.bcm` deve ser gerado pelo proprio Expert SINTA apos o cadastro das variaveis, perguntas, regras e objetivo.
 
-Depois de salvar o projeto no Expert SINTA, coloque o arquivo `.bcm` dentro da pasta:
+Depois de salvar o projeto no Expert SINTA, coloque o arquivo `.bcm` dentro da pasta
 
-```text
-projeto-expert-sinta/
-```
 
-## Roteiro de Execucao
 
-1. Abrir o projeto no Expert SINTA;
-2. Iniciar uma consulta;
-3. Responder as perguntas apresentadas pelo sistema;
-4. Verificar a conclusao apresentada;
-5. Comparar a conclusao com os cenarios de teste.
 
-## Autores
-
-Paulo Felipe Torres e Mel.
